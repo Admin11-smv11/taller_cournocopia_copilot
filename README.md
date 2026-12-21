@@ -1,0 +1,2 @@
+# taller_cournocopia_copilot
+taller_seguridad_cournocopia_copilot
